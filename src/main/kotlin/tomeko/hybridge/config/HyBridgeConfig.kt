@@ -47,6 +47,11 @@ object HyBridgeConfig : Config(
         }
     }
 
+    //? if !forge {
+    @MasterToggle
+    var enabled: Boolean = true
+    //?}
+
     //? if forge {
     //@Exclude
     //?}
@@ -118,6 +123,8 @@ object HyBridgeConfig : Config(
         category = CATEGORY_DEBUG,
     )
     var debugModeEnabled = false
+        //? if !forge
+        get() = HyBridgeConfig.enabled && field
 
     @Slider(
         //? if forge {
