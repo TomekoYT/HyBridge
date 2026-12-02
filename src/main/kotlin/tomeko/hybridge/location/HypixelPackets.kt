@@ -15,16 +15,24 @@ import net.minecraftforge.fml.common.network.FMLNetworkEvent
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents
 //?}
+//? if !forge
+import tomeko.hybridge.config.HyBridgeConfig
 import tomeko.hybridge.utils.Debug
 
 object HypixelPackets {
     var onHypixel = false
+        //? if !forge
+        get() = HyBridgeConfig.enabled && field
         private set
 
     var inDuels = false
+        //? if !forge
+        get() = HyBridgeConfig.enabled && field
         private set
 
     var inTheBridge = false
+        //? if !forge
+        get() = HyBridgeConfig.enabled && field
         private set
 
     var currentMapName: String? = null
