@@ -20,3 +20,7 @@ Minecraft mod for Hypixel adding height overlay for The Bridge
 
 - Darken blocks on height limit
 - Set opacity of height overlay blocks darkening
+
+## Special Thanks
+
+- [Luna](https://github.com/lunaynx) - OneConfig mod toggle support
