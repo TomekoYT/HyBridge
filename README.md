@@ -24,3 +24,4 @@ Minecraft mod for Hypixel adding height overlay for The Bridge
 ## Special Thanks
 
 - [Luna](https://github.com/lunaynx) - OneConfig mod toggle support
+- [Wyvest](https://github.com/Wyvest) - Config descriptions improvements
