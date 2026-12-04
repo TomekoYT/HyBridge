@@ -45,6 +45,9 @@ object HyBridgeConfig : Config(
                 addDependency(dependency, condition)
             }
         }
+        hideIf("debugModeInfo") { true }
+        hideIf("debugModeEnabled") { true }
+        hideIf("debugModeHeight") { true }
     }
 
     //? if !forge {
@@ -81,8 +84,8 @@ object HyBridgeConfig : Config(
         //?} else {
         title =
             //?}
-            "Opacity",
-        description = "Set opacity of height overlay blocks darkening in Hypixel The Bridge",
+            "Opacity (%)",
+        description = "How dark the blocks at the height limit are in Hypixel The Bridge",
         min = 0f, max = 100f,
         //? if forge
         //step = 1,
