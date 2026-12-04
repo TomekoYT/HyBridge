@@ -45,9 +45,6 @@ object HyBridgeConfig : Config(
                 addDependency(dependency, condition)
             }
         }
-        hideIf("debugModeInfo") { true }
-        hideIf("debugModeEnabled") { true }
-        hideIf("debugModeHeight") { true }
     }
 
     //? if !forge {
