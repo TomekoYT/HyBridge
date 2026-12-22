@@ -1,52 +1,32 @@
-package tomeko.hybridge//? if forge {
-/*import cc.polyfrost.oneconfig.events.EventManager
-import net.minecraftforge.fml.common.Mod
-import net.minecraftforge.fml.common.event.FMLInitializationEvent
-*///?} elif ornithe {
-//import net.ornithemc.osl.entrypoints.api.ModInitializer
+package tomeko.hybridge
+
+//? if ornithe {
+import net.ornithemc.osl.entrypoints.api.ModInitializer
 //?} else {
-import net.fabricmc.api.ClientModInitializer
-//?}
+/*import net.fabricmc.api.ClientModInitializer
+*///?}
 import tomeko.hybridge.commands.*
 import tomeko.hybridge.config.*
 import tomeko.hybridge.heightlimit.*
 import tomeko.hybridge.location.*
 import tomeko.hybridge.utils.*
 
-//? if forge {
-/*@Mod(
-    modid = Constants.MOD_ID,
-    name = Constants.MOD_NAME,
-    version = Constants.MOD_VERSION,
-    modLanguageAdapter = "cc.polyfrost.oneconfig.utils.KotlinLanguageAdapter",
-    dependencies = "required-after:hypixel_mod_api"
-)
-*///?}
 class HyBridge
 //? if ornithe {
-//: ModInitializer
+: ModInitializer
 //?} elif fabric {
-    : ClientModInitializer
-//?}
+    /*: ClientModInitializer
+*///?}
 {
-    //? if forge {
-    //@Mod.EventHandler
-    //?} else {
     override
-    //?}
     fun
     //? if ornithe {
-    //init(
+    init(
     //?} else {
-            onInitializeClient(
-        //?}
-        //? if forge {
-        //event: FMLInitializationEvent
-        //?}
+            /*onInitializeClient(
+        *///?}
     ) {
-        //? if forge {
-        //EventManager.INSTANCE.register(this)
-        //?}
+        Debug.forceLog("Initializing...")
 
         HyBridgeCommand.register()
 
@@ -56,6 +36,6 @@ class HyBridge
 
         HypixelPackets.register()
 
-        Debug.forceLog("${Constants.MOD_VERSION} Initialized!")
+        Debug.forceLog("Initialized!")
     }
 }

@@ -18,12 +18,8 @@ import java.util.stream.Stream;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 
-//? if forge {
-//import org.spongepowered.asm.lib.tree.ClassNode;
-//?} else {
 import com.llamalad7.mixinextras.MixinExtrasBootstrap;
 import org.objectweb.asm.tree.ClassNode;
-//?}
 
 public class MixinPlugin implements IMixinConfigPlugin {
     private static final List<MixinPlugin> mixinPlugins = new ArrayList<>();
