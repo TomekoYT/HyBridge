@@ -13,7 +13,10 @@ import org.lwjgl.opengl.GL11
 //?} else {
 /*import com.mojang.blaze3d.vertex.VertexConsumer
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents
-import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderContext
+//? if >= 26.4
+//import net.fabricmc.fabric.api.client.rendering.v1.level.LevelSubmitContext
+//? else
+import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderContext as LevelSubmitContext
 import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents
 import net.minecraft.client.Minecraft
 import net.minecraft.client.multiplayer.ClientLevel
@@ -582,7 +585,7 @@ object HeightLimitRenderer {
         //? if 1.8.9 {
         event: RenderWorldLastEvent
         //?} else {
-        /*context: LevelRenderContext
+        /*context: LevelSubmitContext
         *///?}
     ) {
         if (!HyBridgeConfig.debugModeEnabled && (!HyBridgeConfig.heightOverlay || !HypixelPackets.inTheBridge)) {
